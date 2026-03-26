@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1700" viewBox="0 0 1800 1700">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#6c8ebf"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#9aa7b2" flood-opacity="0.35"/>
+    </filter>
+    <style>
+      .bg { fill: #f7f9fc; }
+      .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #1f2937; }
+      .subtitle { font: 500 18px 'Segoe UI', Arial, sans-serif; fill: #5b6472; }
+      .action { fill: #ffffff; stroke: #6c8ebf; stroke-width: 2; rx: 14; ry: 14; filter: url(#shadow); }
+      .actionText { font: 600 20px 'Segoe UI', Arial, sans-serif; fill: #243140; }
+      .decision { fill: #fff2cc; stroke: #d6b656; stroke-width: 2; filter: url(#shadow); }
+      .decisionText { font: 700 19px 'Segoe UI', Arial, sans-serif; fill: #664d00; }
+      .groupUser { fill: #e1f0ff; stroke: #6c8ebf; stroke-width: 2; rx: 16; ry: 16; }
+      .groupAdmin { fill: #d5e8d4; stroke: #82b366; stroke-width: 2; rx: 16; ry: 16; }
+      .flow { stroke: #6c8ebf; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .label { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #374151; }
+      .lane { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #123a63; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1700"/>
+  <text class="title" x="900" y="48" text-anchor="middle">Photo Studio App - Activity Diagram</text>
+  <text class="subtitle" x="900" y="78" text-anchor="middle">Нэвтрэлтээс эхлээд user/admin урсгал хүртэлх ажиллагаа</text>
+
+  <circle cx="900" cy="120" r="24" fill="#1f2937"/>
+
+  <rect class="action" x="760" y="180" width="280" height="66"/>
+  <text class="actionText" x="900" y="222" text-anchor="middle">Home дэлгэц</text>
+
+  <rect class="action" x="735" y="290" width="330" height="66"/>
+  <text class="actionText" x="900" y="332" text-anchor="middle">Login / Register дэлгэц</text>
+
+  <polygon class="decision" points="900,410 1015,490 900,570 785,490"/>
+  <text class="decisionText" x="900" y="487" text-anchor="middle">Бүртгэлтэй юу?</text>
+  <text class="decisionText" x="900" y="512" text-anchor="middle">Firebase user</text>
+
+  <rect class="action" x="270" y="465" width="270" height="66"/>
+  <text class="actionText" x="405" y="507" text-anchor="middle">Бүртгүүлэх</text>
+
+  <rect class="action" x="230" y="595" width="350" height="82"/>
+  <text class="actionText" x="405" y="632" text-anchor="middle">Firestore users collection-д</text>
+  <text class="actionText" x="405" y="658" text-anchor="middle">name, email, role=user үүсгэх</text>
+
+  <rect class="action" x="735" y="615" width="330" height="66"/>
+  <text class="actionText" x="900" y="657" text-anchor="middle">Firebase Auth нэвтрэлт</text>
+
+  <rect class="action" x="760" y="730" width="280" height="66"/>
+  <text class="actionText" x="900" y="772" text-anchor="middle">users.role унших</text>
+
+  <polygon class="decision" points="900,860 1015,940 900,1020 785,940"/>
+  <text class="decisionText" x="900" y="936" text-anchor="middle">Role?</text>
+  <text class="decisionText" x="900" y="962" text-anchor="middle">user / admin</text>
+
+  <rect class="groupUser" x="80" y="1080" width="760" height="480"/>
+  <text class="lane" x="460" y="1120" text-anchor="middle">User урсгал</text>
+
+  <rect class="action" x="300" y="1150" width="320" height="66"/>
+  <text class="actionText" x="460" y="1192" text-anchor="middle">MainLayout</text>
+
+  <rect class="action" x="130" y="1270" width="660" height="86"/>
+  <text class="actionText" x="460" y="1308" text-anchor="middle">Booking: өдөр сонгох, сул цаг шалгах,</text>
+  <text class="actionText" x="460" y="1336" text-anchor="middle">цаг + төрөл сонгоод bookings-д хадгалах</text>
+
+  <rect class="action" x="130" y="1385" width="660" height="86"/>
+  <text class="actionText" x="460" y="1423" text-anchor="middle">Chat: текст эсвэл зураг илгээх,</text>
+  <text class="actionText" x="460" y="1451" text-anchor="middle">Firestore / Firebase Storage ашиглах</text>
+
+  <rect class="action" x="130" y="1500" width="660" height="86"/>
+  <text class="actionText" x="460" y="1538" text-anchor="middle">Profile: user_photos болон bookings</text>
+  <text class="actionText" x="460" y="1566" text-anchor="middle">түүхийг stream/query-р харах</text>
+
+  <rect class="groupAdmin" x="960" y="1080" width="760" height="480"/>
+  <text class="lane" x="1340" y="1120" text-anchor="middle">Admin урсгал</text>
+
+  <rect class="action" x="1180" y="1150" width="320" height="66"/>
+  <text class="actionText" x="1340" y="1192" text-anchor="middle">AdminPage</text>
+
+  <rect class="action" x="1010" y="1270" width="660" height="86"/>
+  <text class="actionText" x="1340" y="1308" text-anchor="middle">Users list: хэрэглэгчдийг харах,</text>
+  <text class="actionText" x="1340" y="1336" text-anchor="middle">popup нээх, chat товч ашиглах</text>
+
+  <rect class="action" x="1010" y="1385" width="660" height="86"/>
+  <text class="actionText" x="1340" y="1423" text-anchor="middle">Bookings list: захиалгыг user-аар бүлэглэх,</text>
+  <text class="actionText" x="1340" y="1451" text-anchor="middle">түүх харах, delete хийх</text>
+
+  <rect class="action" x="1010" y="1500" width="660" height="86"/>
+  <text class="actionText" x="1340" y="1538" text-anchor="middle">Upload photo: Supabase user_photos bucket +</text>
+  <text class="actionText" x="1340" y="1566" text-anchor="middle">Firestore user_photos metadata хадгалах</text>
+
+  <path class="flow" d="M900 144 L900 180"/>
+  <path class="flow" d="M900 246 L900 290"/>
+  <path class="flow" d="M900 356 L900 410"/>
+
+  <path class="flow" d="M785 490 L540 490"/>
+  <text class="label" x="615" y="470">Үгүй</text>
+  <path class="flow" d="M405 531 L405 595"/>
+  <path class="flow" d="M580 636 L685 636 L685 323 L735 323"/>
+  <text class="label" x="610" y="614">Буцаад нэвтрэх</text>
+
+  <path class="flow" d="M900 570 L900 615"/>
+  <text class="label" x="935" y="602">Тийм</text>
+  <path class="flow" d="M900 681 L900 730"/>
+  <path class="flow" d="M900 796 L900 860"/>
+
+  <path class="flow" d="M785 940 L460 940 L460 1080"/>
+  <text class="label" x="615" y="920">user</text>
+  <path class="flow" d="M1015 940 L1340 940 L1340 1080"/>
+  <text class="label" x="1140" y="920">admin</text>
+
+  <path class="flow" d="M460 1216 L460 1270"/>
+  <path class="flow" d="M460 1356 L460 1385"/>
+  <path class="flow" d="M460 1471 L460 1500"/>
+
+  <path class="flow" d="M1340 1216 L1340 1270"/>
+  <path class="flow" d="M1340 1356 L1340 1385"/>
+  <path class="flow" d="M1340 1471 L1340 1500"/>
+
+  <rect x="705" y="1615" width="390" height="56" rx="28" ry="28" fill="#1f2937"/>
+  <text x="900" y="1650" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">Үйлдэл амжилттай дуусах</text>
+
+  <path class="flow" d="M790 1543 L900 1543 L900 1615"/>
+  <path class="flow" d="M1010 1543 L900 1543"/>
+</svg>

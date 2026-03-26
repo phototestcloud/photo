@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#6c8ebf"/>
+    </marker>
+    <marker id="dashArrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#7b8794"/>
+    </marker>
+    <style>
+      .bg { fill: #f7f9fc; }
+      .title { font: 700 34px 'Segoe UI', Arial, sans-serif; fill: #1f2937; }
+      .subtitle { font: 500 18px 'Segoe UI', Arial, sans-serif; fill: #5b6472; }
+      .head { fill: #ffffff; stroke: #6c8ebf; stroke-width: 2; rx: 12; ry: 12; }
+      .actor { fill: #e1f0ff; stroke: #6c8ebf; stroke-width: 2; rx: 12; ry: 12; }
+      .headText { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #243140; }
+      .life { stroke: #9aa7b2; stroke-width: 2; stroke-dasharray: 8 8; }
+      .msg { stroke: #6c8ebf; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .reply { stroke: #7b8794; stroke-width: 2.5; fill: none; stroke-dasharray: 9 7; marker-end: url(#dashArrow); }
+      .label { font: 600 18px 'Segoe UI', Arial, sans-serif; fill: #374151; }
+      .act { fill: #dae8fc; stroke: #6c8ebf; stroke-width: 1.5; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1500" height="980"/>
+  <text class="title" x="750" y="48" text-anchor="middle">Sequence - Цаг захиалах</text>
+  <text class="subtitle" x="750" y="78" text-anchor="middle">Өдөр сонгохоос booking үүсгэх хүртэл</text>
+
+  <rect class="actor" x="70" y="110" width="170" height="56"/>
+  <text class="headText" x="155" y="145" text-anchor="middle">Хэрэглэгч</text>
+  <rect class="head" x="350" y="110" width="190" height="56"/>
+  <text class="headText" x="445" y="145" text-anchor="middle">Flutter App</text>
+  <rect class="head" x="690" y="110" width="170" height="56"/>
+  <text class="headText" x="775" y="145" text-anchor="middle">Firebase Auth</text>
+  <rect class="head" x="1030" y="110" width="230" height="56"/>
+  <text class="headText" x="1145" y="145" text-anchor="middle">Firestore bookings</text>
+
+  <line class="life" x1="155" y1="166" x2="155" y2="900"/>
+  <line class="life" x1="445" y1="166" x2="445" y2="900"/>
+  <line class="life" x1="775" y1="166" x2="775" y2="900"/>
+  <line class="life" x1="1145" y1="166" x2="1145" y2="900"/>
+
+  <rect class="act" x="436" y="190" width="18" height="620"/>
+  <rect class="act" x="1136" y="255" width="18" height="540"/>
+  <rect class="act" x="766" y="555" width="18" height="110"/>
+
+  <path class="msg" d="M155 210 L445 210"/>
+  <text class="label" x="300" y="198" text-anchor="middle">Өдөр сонгох</text>
+
+  <path class="msg" d="M445 285 L1145 285"/>
+  <text class="label" x="795" y="273" text-anchor="middle">Сонгосон өдрийн booking-уудыг query хийх</text>
+
+  <path class="reply" d="M1145 355 L445 355"/>
+  <text class="label" x="795" y="343" text-anchor="middle">Захиалгатай цагууд</text>
+
+  <path class="reply" d="M445 425 L155 425"/>
+  <text class="label" x="300" y="413" text-anchor="middle">Сул цагийг UI дээр харуулах</text>
+
+  <path class="msg" d="M155 505 L445 505"/>
+  <text class="label" x="300" y="493" text-anchor="middle">Цаг, төрөл сонгоод "Захиалах"</text>
+
+  <path class="msg" d="M445 575 L775 575"/>
+  <text class="label" x="610" y="563" text-anchor="middle">currentUser авах</text>
+
+  <path class="reply" d="M775 645 L445 645"/>
+  <text class="label" x="610" y="633" text-anchor="middle">user.uid буцаах</text>
+
+  <path class="msg" d="M445 725 L1145 725"/>
+  <text class="label" x="795" y="713" text-anchor="middle">bookings.add(userId, dateTime, photoType, price, createdAt)</text>
+
+  <path class="reply" d="M1145 795 L445 795"/>
+  <text class="label" x="795" y="783" text-anchor="middle">Амжилттай хадгаллаа</text>
+
+  <path class="reply" d="M445 865 L155 865"/>
+  <text class="label" x="300" y="853" text-anchor="middle">Амжилтын мэдэгдэл харуулах</text>
+</svg>
